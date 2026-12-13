@@ -1,6 +1,5 @@
 // Aygul Ismayilova 251ADB153
-// Resources used: <every AI tool, website and book you used; details in comments where you used them>
-
+// Resources used: < https://gemini.google.com/app/3647d9e5b0bf5e48 I used gemini ai to nderstand go language and to understand and use functions >
 package main
 
 // Fill in your details: plain ASCII, no spaces (for example "Anna", "Berzina", "221RDB123").
